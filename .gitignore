@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Flask
+instance/
+.webassets-cache
+
+# Database
+site.db
+*.sqlite3
+
+# OS metadata
+.DS_Store
+Thumbs.db
